@@ -175,9 +175,3 @@ http://localhost:3000 에 접속해서 회원가입하면 된다.
 ```
 
 `backend/app`에는 이 밖에 `config.py`, `deps.py`, `errors.py`, `pagination.py`가 있다. 파일별 역할은 `backend/README.md`에 있다.
-
-## 팀원 역할
-
-| 이름 | 역할 |
-| --- | --- |
-|  |  |
